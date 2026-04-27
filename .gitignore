@@ -1,0 +1,6 @@
+*.py
+*.spec
+build/
+venv/
+.vscode/
+dist/
